@@ -10,6 +10,8 @@
 
 - Results on every keystroke, with the reason for each match
 - Folders on the left and a sortable table of results
+- The chosen file shown beside the list, with its own text or picture
+- A browser version with the same search core, which can open a folder of yours without uploading it
 - Exact names first, then word starts, then the rest
 
 ## Screens
@@ -21,7 +23,7 @@
 
 ## Stack
 
-Rust, Tauri, React.
+Rust, Tauri, React, WebAssembly.
 
 ## Documentation
 
